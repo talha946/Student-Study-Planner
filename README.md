@@ -94,6 +94,7 @@ User accounts and academic information are stored locally on the device. Data is
 
 The application provides in-app reminders for pending tasks, assignments, and today's study schedule.
 
+
 ## Project Information
 
 **Project Name:** Student Study Planner & Task Manager
@@ -104,8 +105,13 @@ The application provides in-app reminders for pending tasks, assignments, and to
 
 **Database:** SQLite
 
-**Developer:** Talha
+## Development Team
+
+1. **Talha Shah**
+2. **M. Azmeer**
+3. **M. Asadullah**
 
 ## Repository
 
 GitHub: https://github.com/talha946/Student-Study-Planner
+
